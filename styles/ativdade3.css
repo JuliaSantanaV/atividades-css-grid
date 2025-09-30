@@ -1,0 +1,83 @@
+body {
+    background-color: black;
+    color: white;
+}
+.container {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-rows: repeat(6, 100px);
+    align-content: center;
+}
+.div1 {
+  grid-column: 1/2;
+  grid-row: 1/2;
+  background-color: #624E12;
+}
+.div2 {
+  grid-column: 2/3;
+  grid-row: 1/2;
+  background-color: #626E1F;
+}
+.div3 {
+    grid-column: 3/5;
+    grid-row: 1/2;
+    background-color: #396711;
+}
+.div4 {
+    grid-column: 5/6;
+    grid-row: 1/2;
+    background-color: #1A6510;
+}
+.div5 {
+    grid-column: 5/6;
+    grid-row: 2/6;
+    background-color:#196E32;
+}
+.div6 {
+    grid-column: 1/2;
+    grid-row: 2/3;
+    background-color: #1E6F56;
+}
+.div7 {
+    grid-column: 2/3;
+    grid-row: 2/3;
+    background-color: #11646A;
+}
+.div8 {
+    grid-column: 1/2;
+    grid-row: 3/4;
+    background-color: #134B6A;
+}
+.div9 {
+    grid-column: 2/3;
+    grid-row: 3/4;
+    background-color: #0F2464;
+}
+.div10 {
+    grid-column: 1/2;
+    grid-row: 4/5;
+    background-color: #2B1F73;
+}
+.div11 {
+    grid-column: 2/3;
+    grid-row: 4/5;
+    background-color: #461D72;
+}
+.div12 {
+    grid-column: 1/2;
+    grid-row: 5/6;
+    background-color: #5B146E;
+}
+.div13 {
+    grid-column: 2/3;
+    grid-row: 5/6;
+    background-color: #661258;
+}
+.div14 {
+    grid-column: 3/5;
+    grid-row: 2/6;
+    background-color: #731F45;
+}
+body {
+    background-color: black;
+}
